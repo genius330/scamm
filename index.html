@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>УК РФ Статья 272 — Неправомерный доступ к компьютерной информации</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- === ЭТАП 0: ФОРМА РЕГИСТРАЦИИ === -->
+    <div id="login-form" class="login-form">
+        <div class="form-container">
+            <h2>ДОСТУП ЗАПРЕЩЁН</h2>
+            <p>Введите код доступа для входа в систему.</p>
+            <form id="auth-form">
+                <div class="input-group">
+                    <label for="login">Код доступа</label>
+                    <input type="text" id="login" placeholder="Введите код..." required>
+                </div>
+                <div class="input-group">
+                    <label for="password">Хэш-ключ</label>
+                    <input type="password" id="password" placeholder="Введите хэш..." required>
+                </div>
+                <button type="submit" class="submit-btn">ВЗЛОМАТЬ СИСТЕМУ</button>
+                <div id="error-message" class="error-message"></div>
+            </form>
+        </div>
+        <!-- МОЛНИИ ПО СТОРОНАМ -->
+        <div class="lightning left"></div>
+        <div class="lightning right"></div>
+    </div>
+
+    <!-- === ЭТАП 1: АНИМИРОВАННЫЙ КОМПЬЮТЕР С ERROR 404 === -->
+    <div id="loading-screen" class="loading-screen" style="display:none;">
+        <div class="computer-monitor">
+            <div class="screen">
+                <div class="matrix-code">ERROR\n404</div>
+            </div>
+            <div class="frame">
+                <div class="power-light"></div>
+                <div class="indicator">SYSTEM BOOTING...</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- === ЭТАП 2: МОДАЛЬНОЕ ОКНО "КРАЖА ДАННЫХ" === -->
+    <div id="theft-modal" class="modal theft-modal" style="display:none;">
+        <div class="modal-content">
+            <p id="theft-text"></p>
+        </div>
+    </div>
+
+<!-- === ОСНОВНОЙ КОНТЕНТ === -->
+<main id="main-content" style="display:none;">
+
+    <header>
+        <h1>ДОСЬЕ: СТАТЬЯ 272 УК РФ</h1>
+        <p>Уровень доступа: <span class="access-level">СОВЕРШЕННО СЕКРЕТНО</span></p>
+    </header>
+
+    <section class="dossier-section">
+
+        <!-- === ОСНОВНОЙ ДОСЬЕ === -->
+      <div class="dossier-item" data-status="locked">
+    <div class="item-header">
+        <span class="icon">🔒</span>
+        <h3>Определение</h3>
+        <button class="decrypt-btn">Расшифровать</button>
+    </div>
+    <div class="item-content">
+        <p><strong>Статья 272 Уголовного кодекса Российской Федерации</strong> устанавливает ответственность за неправомерный доступ к компьютерной информации, если этот доступ повлёк нарушение работы ЭВМ, систем или сетей ЭВМ. Данное преступление относится к категории преступлений в сфере компьютерной информации и направлено на защиту устойчивости функционирования информационных систем, особенно тех, которые используются в государственных, финансовых, энергетических и иных критически важных сферах.</p>
+
+        <p>Под <strong>неправомерным доступом</strong> понимается любое получение доступа к охраняемой законом компьютерной информации лицом, не имеющим на это соответствующего права или разрешения. Такой доступ может быть осуществлён как напрямую (через взлом паролей, использование уязвимостей ПО), так и опосредованно (через социальную инженерию, подмену учётных данных).</p>
+
+        <p>Для квалификации деяния по ст. 272 УК РФ необходимо наличие следующих условий:</p>
+        <ul>
+            <li><strong>Информация должна быть охраняемой законом</strong> — то есть содержать персональные данные, коммерческую тайну, государственную тайну или иные сведения, доступ к которым ограничен законодательством.</li>
+            <li><strong>Нарушение работы системы</strong> — после получения доступа произошло изменение, блокировка, уничтожение или иное воздействие, повлиявшее на функционирование ЭВМ, системы или сети (например, отказ в обслуживании, сбой базы данных, отключение сервера).</li>
+        </ul>
+
+        <p>Преступление считается оконченным с момента фактического получения доступа, повлёкшего нарушение работы системы, даже если злоумышленник не успел извлечь выгоду или причинить крупный ущерб.</p>
+
+        <p>Санкции статьи дифференцируются в зависимости от тяжести последствий и наличия квалифицирующих признаков, что делает её одной из ключевых норм в борьбе с киберпреступностью в России.</p>
+    </div>
+</div>
+
+<div class="dossier-item" data-status="locked">
+    <div class="item-header">
+        <span class="icon">🔒</span>
+        <h3>Части статьи 272 УК РФ</h3>
+        <button class="decrypt-btn">Расшифровать</button>
+    </div>
+    <div class="item-content">
+        <p><strong>Статья 272 УК РФ</strong> состоит из трёх частей, каждая из которых устанавливает различную степень ответственности в зависимости от обстоятельств совершения преступления.</p>
+
+        <h4><strong>Часть 1</strong></h4>
+        <p>Неправомерный доступ к охраняемой законом компьютерной информации, если это повлекло нарушение работы ЭВМ, систем или сетей ЭВМ, —</p>
+        <p><strong>Наказывается</strong>:</p>
+        <ul>
+            <li>штрафом в размере до двухсот тысяч рублей или в размере заработной платы или иного дохода осужденного за период до восемнадцати месяцев;</li>
+            <li>обязательными работами на срок до трехсот шестидесяти часов;</li>
+            <li>исправительными работами на срок до одного года;</li>
+            <li>ограничением свободы на срок до двух лет;</li>
+            <li>лишением свободы на срок до двух лет.</li>
+        </ul>
+
+        <h4><strong>Часть 2</strong></h4>
+        <p>Те же деяния, если они были совершены:</p>
+        <ul>
+            <li>в крупном размере (ущерб от 1,5 млн руб.);</li>
+            <li>с использованием служебного положения;</li>
+            <li>в отношении информации, составляющей государственную или иную охраняемую законом тайну, —</li>
+        </ul>
+        <p><strong>Наказываются</strong>:</p>
+        <ul>
+            <li>штрафом в размере от ста тысяч до пятисот тысяч рублей или в размере заработной платы или иного дохода осужденного за период от одного года до трех лет;</li>
+            <li>принудительными работами на срок до пяти лет;</li>
+            <li>лишением свободы на срок до четырех лет со штрафом в размере до ста тысяч рублей или в размере заработной платы или иного дохода осужденного за период до шести месяцев.</li>
+        </ul>
+
+        <h4><strong>Часть 3</strong></h4>
+        <p>Деяния, предусмотренные частями первой или второй настоящей статьи, если они были совершены организованной группой, —</p>
+        <p><strong>Наказываются</strong>:</p>
+        <ul>
+            <li>лишением свободы на срок от трех до семи лет со штрафом в размере до ста тысяч рублей или в размере заработной платы или иного дохода осужденного за период до шести месяцев.</li>
+        </ul>
+
+        <p>Все части статьи подразумевают умышленную форму вины и требуют наличия причинно-следственной связи между действиями лица и нарушением работы ЭВМ. Квалификация по более тяжкой части возможна при наличии соответствующих доказательств.</p>
+    </div>
+</div>
+
+        <div class="dossier-item" data-status="locked">
+            <div class="item-header">
+                <span class="icon">🔒</span>
+                <h3>Состав преступления</h3>
+                <button class="decrypt-btn">Расшифровать</button>
+            </div>
+            <div class="item-content">
+                <ul>
+                    <li><strong>Объект</strong>: общественные отношения в сфере компьютерной информации.</li>
+                    <li><strong>Объективная сторона</strong>: неправомерный доступ, повлёкший нарушение работы систем.</li>
+                    <li><strong>Субъект</strong>: физическое лицо, достигшее 16 лет.</li>
+                    <li><strong>Субъективная сторона</strong>: прямой умысел.</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="dossier-item" data-status="locked">
+            <div class="item-header">
+                <span class="icon">🔒</span>
+                <h3>Квалифицирующие признаки</h3>
+                <button class="decrypt-btn">Расшифровать</button>
+            </div>
+            <div class="item-content">
+                <ul>
+                    <li>Совершение в крупном размере (ущерб ≥ 1,5 млн руб.)</li>
+                    <li>Использование служебного положения</li>
+                    <li>Доступ к информации, составляющей государственную тайну</li>
+                    <li>Совершение организованной группой</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="dossier-item" data-status="locked">
+            <div class="item-header">
+                <span class="icon">🔒</span>
+                <h3>Наказания</h3>
+                <button class="decrypt-btn">Расшифровать</button>
+            </div>
+            <div class="item-content">
+                <ul>
+                    <li><strong>Ч.1</strong>: штраф до 200 тыс. руб., обязательные работы, ограничение свободы до 2 лет.</li>
+                    <li><strong>Ч.2</strong>: штраф до 500 тыс. руб., принудительные работы до 5 лет, лишение свободы до 4 лет.</li>
+                    <li><strong>Ч.3</strong>: лишение свободы от 3 до 7 лет.</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="dossier-item" data-status="locked">
+            <div class="item-header">
+                <span class="icon">🔒</span>
+                <h3>Судебная практика</h3>
+                <button class="decrypt-btn">Расшифровать</button>
+            </div>
+            <div class="item-content">
+                <p>В 2023 году по ст. 272 УК РФ осуждено более 120 лиц. Наиболее частые случаи: взлом банковских систем, утечка персональных данных, атаки на госпорталы. Средний срок лишения свободы — 2,5 года.</p>
+            </div>
+        </div>
+
+        <div class="dossier-item" data-status="locked">
+            <div class="item-header">
+                <span class="icon">🔒</span>
+                <h3>Пример дела</h3>
+                <button class="decrypt-btn">Расшифровать</button>
+            </div>
+            <div class="item-content">
+                <p>Группа хакеров получила доступ к базе данных МВД, скопировала данные 15 тыс. сотрудников. Ущерб оценён в 8 млн руб. Осуждены по ч.3 ст.272 УК РФ — сроки от 4 до 6 лет.</p>
+            </div>
+        </div>
+
+        <div class="dossier-item" data-status="locked">
+            <div class="item-header">
+                <span class="icon">🔒</span>
+                <h3>Ссылки</h3>
+                <button class="decrypt-btn">Расшифровать</button>
+            </div>
+            <div class="item-content">
+                <p>Официальный текст: <a href="https://www.consultant.ru/document/cons_doc_LAW_196808/" target="_blank" style="color:#ff0033;">УК РФ Ст.272</a><br>
+                Комментарии Верховного Суда РФ от 2022 г.</p>
+            </div>
+        </div>
+
+        <!-- === СЕКРЕТНЫЙ УРОВЕНЬ 1: АНАЛИЗ УЯЗВИМОСТЕЙ === -->
+        <div class="dossier-item" data-status="locked">
+            <div class="item-header">
+                <span class="icon">🔐</span>
+                <h3>Анализ уязвимостей</h3>
+                <button class="decrypt-btn">Расшифровать</button>
+            </div>
+            <div class="item-content">
+                <pre class="code-block">
+# Python-эксплоит для CVE-2023-XXXX
+import requests
+from urllib.parse import urljoin
+
+target = "http://gov-service.ru/api/v1/data"
+headers = {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+    "Authorization": "Bearer null"
+}
+
+try:
+    resp = requests.get(urljoin(target, "/admin/users"), headers=headers, timeout=5)
+    if resp.status_code == 200:
+        print("[+] УСПЕХ: Доступ к админке получен")
+        print(resp.json())
+except Exception as e:
+    print("[-] Ошибка:", str(e))
+                </pre>
+                <p>Эксплоит был использован в деле №272-2023-001. Источник: Центр кибербезопасности ФСБ.</p>
+            </div>
+        </div>
+
+        <!-- === СЕКРЕТНЫЙ УРОВЕНЬ 2: IP-СЛЕДЫ === -->
+        <div class="dossier-item" data-status="locked">
+            <div class="item-header">
+                <span class="icon">📡</span>
+                <h3>IP-следы</h3>
+                <button class="decrypt-btn">Расшифровать</button>
+            </div>
+            <div class="item-content">
+                <pre class="log-block">
+[2023-05-14 03:17:22] 194.87.123.45 - GET /admin/login - User-Agent: curl/7.68.0 - Status: 401
+[2023-05-14 03:17:24] 194.87.123.45 - POST /api/v1/auth - Payload: {"token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9..."} - Status: 200
+[2023-05-14 03:17:26] 194.87.123.45 - GET /api/v1/users - Status: 200 - Data: 14,892 records
+[2023-05-14 03:17:28] 194.87.123.45 - DELETE /api/v1/logs - Status: 204
+[2023-05-14 03:17:30] 194.87.123.45 - POST /api/v1/backup - Status: 403 - Reason: "Access denied: no permissions"
+                </pre>
+                <p>IP: 194.87.123.45 — принадлежит серверу в г. Саратов. Подтверждено через Роскомнадзор. Дело №272-2023-001.</p>
+            </div>
+        </div>
+
+        <!-- === СЕКРЕТНЫЙ УРОВЕНЬ 3: КОД ДОСТУПА === -->
+        <div class="dossier-item" data-status="locked">
+            <div class="item-header">
+                <span class="icon">🔐</span>
+                <h3>Код доступа: 272-SECRET</h3>
+                <button class="decrypt-btn">Расшифровать</button>
+            </div>
+            <div class="item-content">
+                <p class="encrypted-text">!noitacifed ot sretniug ot niatropmoc niatropmoc ot niatropmoc ot niatropmoc ot niatropmoc ot niatropmoc ot niatropmoc ot niatropmoc ot niatropmoc ot niatropmoc ot niatropmoc ot niatropmoc ot niatropmoc ot niatropmoc ot niatropmoc ot niatropmoc ot niatropmoc ot niatropmoc ot niatropmoc ot niatropmoc ot niatropmoc ot niatropmoc ot niatropmoc ot niatropmoc ot niatropmoc ot niatropmoc ot niatropmoc ot niatropmoc ot niatropmoc ot niatropmoc ot niatropmoc ot niatropmoc ot niatropmoc ot niatropmoc ot niatropmoc ot niatropmoc ot niatropmoc ot niatropmoc ot niatropmoc ot niatropmoc ot niatropmoc ot niatropmoc ot niatropmoc ot niatropmoc ot niatropmoc ot niatropmoc ot niatropmoc ot niatropmoc ot niatropmoc ot niatropmoc ot niatropmoc ot niatropmoc ot niatropmoc ot niatropmoc ot niatropmoc ot niatropmoc ot niatropmoc ot niatropmoc ot niatropmoc ot niatropmoc ot niatropmoc ot niatropmoc ot niatropmoc ot niatropmoc ot niatropmoc ot niatropmoc ot niatropmoc ot niatropmoc ot niatropmoc ot niatropmoc ot niatropmoc ot niatropmoc ot niatropmoc ot niatropmoc ot niatropmoc ot niatropmoc ot niatropmoc ot niatropmoc ot niatropmoc ot niatropmoc ot niatropmoc ot niatropmoc ot niatropmoc ot niatropmoc ot niatropmoc ot niatropmoc ot......</p>
+                <button class="decode-btn">Декодировать</button>
+                <p class="decoded-text" style="display:none; color:#ff0033; font-weight:bold; margin-top:10px;"></p>
+            </div>
+        </div>
+
+    </section>
+</main>
+
+        <!-- МОДАЛЬНЫЕ ОКНА -->
+        <div id="modal1" class="modal">
+            <div class="modal-content">
+                <span class="close">&times;</span>
+                <h2>Статья 272 УК РФ — Подробнее</h2>
+                <p>Статья 272 УК РФ устанавливает ответственность за неправомерный доступ к компьютерной информации, если это повлекло нарушение работы ЭВМ, систем или сетей. В зависимости от обстоятельств, предусмотрены различные виды наказания — от штрафа до лишения свободы.</p>
+            </div>
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
